@@ -53,9 +53,9 @@
           <div class="orbit orbit-two"></div>
           <span>RP</span>
         </div>
-        <div class="status"><span class="status-dot"></span> Open to ML security, privacy, and applied ML roles</div>
+        <div class="status"><span class="status-dot"></span> AI/ML Engineer at Aitronix Labs</div>
         <dl class="quick-facts">
-          <div><dt>Focus</dt><dd>Privacy-preserving ML and model auditing</dd></div>
+          <div><dt>Focus</dt><dd>Governed AI agents, privacy-preserving ML, and model auditing</dd></div>
           <div><dt>Strength</dt><dd>Controlled experiments and failure analysis</dd></div>
           <div><dt>Based in</dt><dd>India • Open to remote</dd></div>
         </dl>
@@ -96,7 +96,26 @@
         </article>
 
         <article class="project-card reveal">
-          <div class="project-topline"><span>Applied differential privacy</span><span>02</span></div>
+          <div class="project-topline"><span>AI engineering · Aitronix Labs</span><span>02</span></div>
+          <h3>AI Code-Generation Platform</h3>
+          <p>At Aitronix Labs I work on a platform where AI coding agents turn software tickets into pull requests, with people kept in the loop. My work covers LLM cost controls and observability, human review steps, support for projects that span several repositories, per-project control over the agents' prompts, and evaluating which model should do the work.</p>
+          <div class="metric-callout"><strong>20</strong><span>real open-source bugs in an agent benchmark, graded against hidden tests</span></div>
+          <div class="tag-row"><span>LLM Agents</span><span>Evaluation</span><span>Cost Observability</span><span>Human-in-the-Loop</span></div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-topline"><span>Agent security</span><span>03</span></div>
+          <h3>agentward: Governed-Agent Red-Team Bench</h3>
+          <p>Built a red-team benchmark that measures attack success rate for a tool-using LLM agent, with attacks mapped to the OWASP Agentic Security Initiative taxonomy: goal hijack, tool misuse, privilege abuse, and code execution. It compares the agent's behavior with and without runtime policy enforcement.</p>
+          <p class="muted">The scorer separates what the agent decided (did it attempt a forbidden action) from what enforcement did (blocked, executed, or refused). A policy gate enforces tool-denial and PII-access rules, checked against benign controls to keep the false-positive rate in view.</p>
+          <div class="evidence-links" aria-label="Evidence for agentward">
+            <a href="https://github.com/IMRO8/AGC_OC" target="_blank" rel="noopener">View repository <span>↗</span></a>
+          </div>
+          <div class="tag-row"><span>Python</span><span>OWASP ASI</span><span>Agent Governance</span><span>Red Teaming</span></div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-topline"><span>Applied differential privacy</span><span>04</span></div>
           <h3>Differentially Private FinDiff</h3>
           <p>Adapted FinDiff into a differentially private tabular generator using Opacus and an RDP accountant, then swept privacy budgets on UCI Adult and audited both predictive utility and feature distributions.</p>
           <div class="metric-callout"><strong>0.32 → 0.00</strong><span>minority-class F1 after adding DP</span></div>
@@ -107,8 +126,8 @@
           <div class="tag-row"><span>DP-SGD</span><span>RDP</span><span>Opacus</span><span>Tabular ML</span></div>
         </article>
 
-                <article class="project-card reveal">
-          <div class="project-topline"><span>Machine learning engineering</span><span>03</span></div>
+        <article class="project-card reveal">
+          <div class="project-topline"><span>Machine learning engineering</span><span>05</span></div>
           <h3>Airbnb Price Prediction</h3>
           <p>Ensembled Random Forest, XGBoost, and CatBoost after distribution-based imputation, log normalization, correlation-based feature selection, and five-fold cross-validation with early stopping.</p>
           <div class="metric-callout"><strong>16.4%</strong><span>RMSE improvement over baseline</span></div>
@@ -120,7 +139,7 @@
         </article>
 
         <article class="project-card reveal">
-          <div class="project-topline"><span>Open source</span><span>05</span></div>
+          <div class="project-topline"><span>Open source</span><span>06</span></div>
           <h3>Merged Contribution to Salesforce Merlion</h3>
           <p>Reproduced and fixed a <code>Timedelta</code> conversion error in the NAB data loader of Salesforce's Merlion time-series intelligence library. The patch removed an invalid explicit integer conversion and was merged into the upstream project.</p>
           <div class="metric-callout"><strong>Merged</strong><span>upstream pull request</span></div>
@@ -130,18 +149,8 @@
           <div class="tag-row"><span>Open Source</span><span>Python</span><span>Debugging</span><span>Time Series</span></div>
         </article>
 
-          <article class="project-card reveal">
-          <div class="project-topline"><span>Current systems work</span><span>04</span></div>
-          <h3>Agent Memory & Tooling Prototypes</h3>
-          <p>Prototyping agent workflows around Jira, Confluence, code repositories, episodic execution records, graph retrieval, LangGraph, OpenCode, and observability. The work explores whether prior execution memory can improve future software tasks.</p>
-          <div class="tag-row"><span>Python</span><span>PostgreSQL</span><span>Apache AGE</span><span>LangGraph</span></div>
-        </article>
-
-
-
-
         <article class="project-card reveal">
-          <div class="project-topline"><span>Security education</span><span>04</span></div>
+          <div class="project-topline"><span>Security education</span><span>07</span></div>
           <h3>Systems Security Lab Materials</h3>
           <p>Authored and taught hands-on undergraduate labs covering C, GDB, stack and heap overflows, use-after-free vulnerabilities, return-oriented programming, and practical debugging.</p>
           <div class="metric-callout"><strong>20</strong><span>students taught in security and systems labs</span></div>
@@ -179,6 +188,14 @@
       </div>
       <div class="timeline">
         <article class="timeline-item reveal">
+          <div class="timeline-date">Jun 2026 — Present</div>
+          <div>
+            <h3>AI/ML Engineer</h3>
+            <p class="org"><a href="https://aitronixlabs.com/" target="_blank" rel="noopener">Aitronix Labs</a></p>
+            <p>Working on an agent-based code-generation platform. Added per-project LLM budgets and cost observability, human-in-the-loop steps, multi-repository project support, per-project prompt customization, and a benchmark of 20 real open-source bugs graded against hidden tests, which I used to compare models on cost, success rate, and failure type.</p>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
           <div class="timeline-date">Jan 2025 — Apr 2026</div>
           <div>
             <h3>Graduate Student Researcher</h3>
@@ -208,12 +225,14 @@
         </div>
         <div class="about-copy reveal">
           <p>My work combines machine learning experimentation, privacy analysis, security education, and low-level debugging. I am most effective when a problem requires both implementation and careful interpretation of what the results actually establish.</p>
-          <p>At UC Riverside, I conducted research work and completed doctoral coursework in Computer Science. I previously earned an MS in Computer Science from Arizona State University with a 4.0 GPA.</p>
+          <p>I am an AI/ML Engineer at Aitronix Labs, working on AI coding agents. At UC Riverside, I conducted research work and completed doctoral coursework in Computer Science. I previously earned an MS in Computer Science from Arizona State University with a 4.0 GPA.</p>
           <div class="skills-groups">
-            <div><h3>Languages</h3><p>Python, C++, C, TypeScript, JavaScript</p></div>
-            <div><h3>ML &amp; Data</h3><p>PyTorch, scikit-learn, pandas, NumPy, XGBoost, CatBoost, Matplotlib, SQL, MongoDB</p></div>
-            <div><h3>Privacy &amp; Security</h3><p>Differential privacy, DP-SGD, Opacus, membership-inference attacks, synthetic data generation, GDB, IDA, memory exploitation</p></div>
-            <div><h3>Tools</h3><p>Linux, Git, Conda, Jupyter, PDB</p></div>
+            <div><h3>Languages</h3><p>Python, C++, C, Go, SQL, TypeScript, JavaScript</p></div>
+            <div><h3>AI Agents &amp; LLMOps</h3><p>Temporal, Langfuse, LangChain, MCP, agent evaluation, runtime policy enforcement</p></div>
+            <div><h3>ML &amp; Data</h3><p>PyTorch, scikit-learn, Databricks, pandas, NumPy, XGBoost, CatBoost, Matplotlib</p></div>
+            <div><h3>Privacy &amp; Security</h3><p>Differential privacy, DP-SGD, Opacus, membership-inference attacks, synthetic data generation, GDB, IDA, Nessus, Orca, Prisma, memory exploitation</p></div>
+            <div><h3>Databases &amp; Web</h3><p>PostgreSQL, MongoDB, Redis, React, Node, Express, AWS</p></div>
+            <div><h3>Tools</h3><p>Linux, Git, Docker, Conda, Jupyter, PDB</p></div>
           </div>
         </div>
       </div>
